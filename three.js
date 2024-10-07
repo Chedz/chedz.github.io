@@ -16,18 +16,16 @@ const camera = new THREE.PerspectiveCamera(
 );
 
 // Add Event Listener for scrolling
-let globalYScrollAmount = 0;
-// what should we do when scrolling occurs
-function runOnScroll(yScrollAmount) {
-    // not the most exciting thing, but a thing nonetheless
-    console.log(yScrollAmount);
+let scrollPercent = 0;
+document.getElementById('scrollProgress').innerText = 'Scroll Progress : ' + scrollPercent.toFixed(2);
+function runOnScroll() {
 
-    globalYScrollAmount+=yScrollAmount;
-
-    if(globalYScrollAmount > document.body.scrollHeight) globalYScrollAmount = document.body.scrollHeight;
-    if(globalYScrollAmount < 0) globalYScrollAmount = 0;
-
-    let scrollPercent = (globalYScrollAmount / document.body.scrollHeight) * 100;
+    scrollPercent =
+    ((document.documentElement.scrollTop || document.body.scrollTop) /
+        ((document.documentElement.scrollHeight ||
+            document.body.scrollHeight) -
+            document.documentElement.clientHeight)) *
+    100;
 
     document.getElementById('scrollProgress').innerText = 'Scroll Progress : ' + scrollPercent.toFixed(2);
 

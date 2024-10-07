@@ -4,6 +4,7 @@
   
 .content {
     grid-area: 1 / 1;
+    position: fixed;
 }
 
 .overlay {
@@ -15,6 +16,10 @@
     position: fixed;
     bottom: 10px;
     left: 10px;
-    z-index: 99;
+    z-index: 3;
     font-size: 3vh;
 }
+
+* {
+    font-size: 40px;  
+  }
