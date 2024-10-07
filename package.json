@@ -1,18 +1,27 @@
 {
-  "name": "threeboilerplate",
+  "name": "personal-portfolio",
   "version": "1.0.0",
-  "description": "The Three.js boilerplate that I'm using in my Tutorials.",
+  "description": "Portfolio website",
   "main": "index.js",
+  "homepage": "https://chedz.github.io",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "dev": "vite",
+    "build": "vite build"
   },
-  "keywords": [],
-  "author": "Wael Yasmina",
+  "keywords": ["Three.js", "React", "Vite", "Node.js"],
+  "author": "Eoin Chedzey",
   "license": "ISC",
   "dependencies": {
+    "@vitejs/plugin-react": "^4.3.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "three": "^0.166.0"
   },
   "devDependencies": {
+    "gh-pages": "^6.1.1",
     "vite": "^5.3.2"
   }
 }

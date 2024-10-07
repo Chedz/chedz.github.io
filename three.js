@@ -1,9 +1,8 @@
 import * as THREE from 'three';
-import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 
 const renderer = new THREE.WebGLRenderer({antialias: true});
 renderer.setSize(window.innerWidth, window.innerHeight);
-document.body.appendChild(renderer.domElement);
+document.getElementById("canvasContainer").appendChild(renderer.domElement);
 
 // Sets the color of the background.
 renderer.setClearColor(0xFEFEFE);
@@ -16,13 +15,34 @@ const camera = new THREE.PerspectiveCamera(
     1000
 );
 
-// Sets orbit control to move the camera around.
-const orbit = new OrbitControls(camera, renderer.domElement);
+// Add Event Listener for scrolling
+let globalYScrollAmount = 0;
+// what should we do when scrolling occurs
+function runOnScroll(yScrollAmount) {
+    // not the most exciting thing, but a thing nonetheless
+    console.log(yScrollAmount);
+
+    globalYScrollAmount+=yScrollAmount;
+
+    if(globalYScrollAmount > document.body.scrollHeight) globalYScrollAmount = document.body.scrollHeight;
+    if(globalYScrollAmount < 0) globalYScrollAmount = 0;
+
+    let scrollPercent = (globalYScrollAmount / document.body.scrollHeight) * 100;
+
+    document.getElementById('scrollProgress').innerText = 'Scroll Progress : ' + scrollPercent.toFixed(2);
+
+    camera.position.set(scrollPercent, 3, 16);
+    camera.lookAt(0, 2, 0);
+};
+  
+document.addEventListener('wheel', (event) => {runOnScroll(event.deltaY)});
+
 
 // Camera positioning.
-camera.position.set(6, 8, 14);
+camera.position.set(0, 3, 16);
+camera.lookAt(0, 2, 0);
 // Has to be done everytime we update the camera position.
-orbit.update();
+// orbit.update();
 
 // Creates a 12 by 12 grid helper.
 const gridHelper = new THREE.GridHelper(12, 12);

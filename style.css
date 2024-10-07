@@ -1,0 +1,20 @@
+.container {
+    display: grid;
+  }
+  
+.content {
+    grid-area: 1 / 1;
+}
+
+.overlay {
+    grid-area: 1 / 1;
+    z-index: 1;
+}
+
+#scrollProgress {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    z-index: 99;
+    font-size: 3vh;
+}
