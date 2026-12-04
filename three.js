@@ -1,11 +1,11 @@
 import * as THREE from 'three';
 
-const renderer = new THREE.WebGLRenderer({antialias: true});
+const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true});
 renderer.setSize(window.innerWidth, window.innerHeight);
 document.getElementById("canvasContainer").appendChild(renderer.domElement);
 
 // Sets the color of the background.
-renderer.setClearColor(0xFEFEFE);
+renderer.setClearColor(0x000000, 0);
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(
