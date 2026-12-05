@@ -1,4 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#17212c"/>
-  <path d="M18 15h9v34h-9zm19 0h9v34h-9zM27 28h10v8H27z" fill="#5cadd6"/>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#071827"/>
+
+  <!-- E monogram -->
+  <path d="M23 25 H58 M23 25 V75
+           M23 50 H51 M23 75 H58"
+        fill="none"
+        stroke="#F1F7FA"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- C monogram -->
+  <path d="M79 32
+           C70 22 49 25 45 43
+           C39 65 57 79 76 68"
+        fill="none"
+        stroke="#38D6C5"
+        stroke-width="8"
+        stroke-linecap="round"/>
+
+  <!-- Dive bubbles -->
+  <circle cx="78" cy="17" r="4" fill="#38D6C5"/>
+  <circle cx="88" cy="28" r="2.5" fill="#38D6C5"/>
 </svg>

@@ -1,10 +1,10 @@
 :root {
-  --ink: #17212c;
-  --muted: #68727d;
-  --blue: #5cadd6;
-  --rose: #b7315d;
-  --paper: rgba(250, 252, 253, 0.18);
-  --line: #dce4e8;
+  --ink: #071827;
+  --muted: #526776;
+  --blue: #38D6C5;
+  --rose: #38D6C5;
+  --paper: rgba(241, 247, 250, 0.18);
+  --line: rgba(56, 214, 197, 0.28);
 }
 
 .cv {
@@ -12,9 +12,9 @@
   margin: 28px auto 90px;
   color: var(--ink);
   background: var(--paper);
-  border: 1px solid rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(241, 247, 250, 0.75);
   border-radius: 18px;
-  box-shadow: 0 24px 80px rgba(22, 38, 50, 0.18);
+  box-shadow: 0 24px 80px rgba(7, 24, 39, 0.18);
   overflow: hidden;
   font-family: "Open Sans", Arial, sans-serif;
 }
@@ -29,7 +29,7 @@
   padding: 72px 76px 56px;
   border-bottom: 1px solid var(--line);
   background:
-    linear-gradient(125deg, rgba(92, 173, 214, 0.10), transparent 48%),
+    linear-gradient(125deg, rgba(56, 214, 197, 0.10), transparent 48%),
     var(--paper);
 }
 
@@ -67,7 +67,7 @@
 .cv-intro {
   max-width: 760px;
   margin-bottom: 34px;
-  color: #44515e;
+  color: #021620;
   font-size: 17px;
   line-height: 1.7;
 }
@@ -175,7 +175,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 34px 76px;
-  background: #17212c;
+  background: #071827;
   color: white;
 }
 
